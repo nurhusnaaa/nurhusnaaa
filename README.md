@@ -1,16 +1,24 @@
-## Hi there 👋
+👋 Hi, I'm Nur Husna binti Mohamed Din
 
-<!--
-**nurhusnaaa/nurhusnaaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Bachelor of IT in IoT · UniKL MIIT · Semester 4**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 Currently exploring **CTF challenges** and building hands-on **IoT projects**
+🌱 Learning more about **forensics**, web exploitation, and embedded systems security
+⚡ Building my skills and collecting certifications for growth
+
+---
+
+## 🚩 CTF & Competitions
+
+- 🔍 Focused on **forensics** and exploring mixed categories
+- Participated in CTF competitions, hackathons and many more
+
+---
+
+## 📬 Connect with me
+
+Feel free to reach out or collaborate on IoT / security projects
+
+[![GitHub](https://img.shields.io/badge/GitHub-nurhusnaaa-181717?style=flat&logo=github)](https://github.com/nurhusnaaa)
